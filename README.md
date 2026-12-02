@@ -16,10 +16,10 @@ I enjoy taking features end-to-end — from clean, accessible UI components and 
 
 ### 🚀 Featured Projects
 
-- **[Alverde System](https://github.com/emilianoandresalvarez9-cyber/Alverdesystem)** — Offline-first Full-Stack POS & ERP built with **React 19, TypeScript, and Supabase**. Features 11 domain modules, IndexedDB sync queues, **63 PostgreSQL migrations** with strict RLS, Deno Edge Functions, **175+ Pull Requests**, and a 5-job CI pipeline (Vitest, pgTAP & Playwright E2E).
-- **[Alverde Storefront](https://github.com/emilianoandresalvarez9-cyber/alverde-sitio)** — Mobile-first, SSR-prerendered public catalog built with **React 19, TypeScript, and Vite**, consuming read-only PostgreSQL RPCs on Supabase with strict CSP security headers.
+- **[Alverde System](https://github.com/emilianoandresalvarez9-cyber/Alverdesystem)** ([Live App](https://alverdesystem.pages.dev)) — Offline-first Full-Stack POS & ERP built with **React 19, TypeScript, and Supabase**. Features 11 domain modules, IndexedDB sync queues, **63 PostgreSQL migrations** with strict RLS, Deno Edge Functions, **175+ Pull Requests**, and a 5-job CI pipeline (Vitest, pgTAP & Playwright E2E).
+- **[Alverde Storefront](https://github.com/emilianoandresalvarez9-cyber/alverde-sitio)** ([Live Catalog](https://alverde-sitio.pages.dev)) — Mobile-first, SSR-prerendered public catalog built with **React 19, TypeScript, and Vite**, consuming read-only PostgreSQL RPCs on Supabase with strict CSP security headers.
 - **[FocusFlow](https://github.com/emilianoandresalvarez9-cyber/focusflow-generacion-t)** — Full-Stack task platform featuring a zero-dependency layered **Node.js 22 REST API** (`Controller → Service → Repository`), parameterized SQL migrations, automated backend tests, and explicit UI state handling.
-- **[DolarAhorroAR](https://github.com/emilianoandresalvarez9-cyber/dolarahorroar)** — Programmatic financial calculator suite (~225+ static & serverless pages) powered by **Node.js, Cloudflare Pages/Workers**, live market APIs, and scheduled GitHub Actions workflows.
+- **[MeasureTwice & DolarAhorroAR](https://github.com/emilianoandresalvarez9-cyber/dolarahorroar)** ([MeasureTwice EN](https://measuretwice.pages.dev) · [DolarAhorroAR](https://dolarahorroar.pages.dev)) — Programmatic calculator platforms (~260+ static & serverless pages across English and Spanish suites) powered by **Node.js, Cloudflare Pages/Workers**, live APIs, and scheduled GitHub Actions.
 
 ---
 
